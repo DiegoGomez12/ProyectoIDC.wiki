@@ -148,8 +148,8 @@ Respecto a la propuesta inicial, durante la implementación final se añadieron 
 
 ### Diagrama de Arquitectura de Infraestructura Actualizado (Azure)
 
-![Diagrama de Arquitectura de Infraestructura en Azure](./Docs/diagrama-arquitectura-azure.png)
+![Diagrama de Arquitectura de Infraestructura en Azure](https://raw.githubusercontent.com/DiegoGomez12/ProyectoIDC/main/Docs/diagrama-arquitectura-azure.png)
 
 ### Diagrama de Deployment Actualizado (Pipeline CI/CD)
 
-![Diagrama de Deployment CI/CD](./Docs/diagrama-deployment-cicd.png)
+![Diagrama de Deployment CI/CD](https://raw.githubusercontent.com/DiegoGomez12/ProyectoIDC/main/Docs/diagrama-deployment-cicd.png)
